@@ -1,0 +1,16 @@
+# Project description file
+
+project.name=NSCorp_Module1
+project.version=8.10
+project.original.version=8.10
+product.name=NeoLoad
+product.original.name=NeoLoad
+ssh.trustUnknownHosts.MONITORS=false
+monitor.tls.insecure=false
+product.original.version=2025.1.2
+project.is-open-test-settings-after-upload=false
+project.id=cc2d3561-dd63-450b-a183-49f6646db19e
+project.config.path=config.zip
+project.config.storage=ZIP
+team.server.enabled=true
+team.server.project=Padmakar0412/NS_NSCorp1

@@ -1,0 +1,1759 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/css2"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    slaProfileEnabled="false" thinkTime="651"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d">
+    <embedded-action>e202bc2f-740a-4ff6-bcfa-1d1d66a94128</embedded-action>
+    <embedded-action>1fbc360c-86a4-4319-a023-a7de9971b77d</embedded-action>
+    <embedded-action>07a9b9b6-015e-41a4-b9be-afd2bd715c5f</embedded-action>
+    <embedded-action>f8c67b7a-7721-4ead-aaf5-b89024dc2fe4</embedded-action>
+    <embedded-action>cb7d4881-8988-4105-b5b9-1cfa8071290e</embedded-action>
+    <embedded-action>16cd97a4-3dfe-46d3-8fc5-2b802440c2b7</embedded-action>
+    <embedded-action>85c5a217-4467-4667-8ecb-b575dab40dd6</embedded-action>
+    <embedded-action>d9bdb473-86fc-4fdc-92cb-ae46744ce7ea</embedded-action>
+    <embedded-action>55832324-9ca3-4c7a-abab-f6cb882f6638</embedded-action>
+    <embedded-action>5b35c4ec-abcf-4090-8bc6-8fbceef0e2dc</embedded-action>
+    <embedded-action>c3d17021-3c99-4ac5-9804-f8d907a56afe</embedded-action>
+    <embedded-action>e9fb5489-fc9b-43ee-ad24-2b508146e9d1</embedded-action>
+    <embedded-action>6d1768fe-e83b-4962-9ea9-b4a37894e700</embedded-action>
+    <embedded-action>99272cc0-c30c-40b4-b10a-a2ee0e9e1866</embedded-action>
+    <embedded-action>d5884165-cd61-4806-8e61-18a278e03748</embedded-action>
+    <embedded-action>8c2e2aa5-1b99-49e4-99f6-fbe96a51629f</embedded-action>
+    <embedded-action>d041c8a7-2298-4496-9e40-14eca1333860</embedded-action>
+    <embedded-action>ea2bfd73-bfed-4477-9dc2-d0759811c712</embedded-action>
+    <embedded-action>983560c0-a2dd-43a2-9e1a-d6d2a11c515c</embedded-action>
+    <embedded-action>f7139e77-e77b-497e-91d4-e8a9b4129bad</embedded-action>
+    <embedded-action>c0d25c2b-9f22-42d3-b72c-f39beaa2ec37</embedded-action>
+    <embedded-action>f0651275-c211-4976-9625-ae981a09c80d</embedded-action>
+    <embedded-action>5aa53e52-d2df-47f8-a037-3d7c1739d1fd</embedded-action>
+    <embedded-action>f45b590d-7389-400f-90e1-33e98e4a3413</embedded-action>
+    <embedded-action>1752c31c-c7e3-424e-b569-1c4d9ca17c7e</embedded-action>
+    <embedded-action>541a9a8e-874e-4af2-add1-351d487a9351</embedded-action>
+    <embedded-action>bb4c0c97-8d68-47a7-900e-d147ef8b0c8c</embedded-action>
+    <embedded-action>f860d8a4-d854-4f9f-b2d3-afc9c34c39c7</embedded-action>
+    <embedded-action>6860f7ed-a922-4a38-8cf4-410275ba25a6</embedded-action>
+    <embedded-action>2476bc72-b335-4daf-baa6-969f7a89ccf2</embedded-action>
+    <embedded-action>679e9e4e-bd8b-4d13-8f6e-76be084357d6</embedded-action>
+    <embedded-action>ea0c50e3-b83c-4db7-b504-470be3a8f7eb</embedded-action>
+    <embedded-action>75d4e8a3-c740-4d95-8e25-a8f1c083036a</embedded-action>
+    <embedded-action>acbb39f1-d5fe-44fa-8cda-81232efeb3a1</embedded-action>
+    <embedded-action>f9f0067f-39a2-4848-80c2-93a96cca83e6</embedded-action>
+    <embedded-action>f34bee3e-2b09-4916-b147-87bf9c77e1d9</embedded-action>
+    <embedded-action>dce7217c-2bb1-442f-b4fb-219d8b4ed80e</embedded-action>
+    <embedded-action>5d46e0aa-4a4b-4411-82bc-34bcf4d6a962</embedded-action>
+    <embedded-action>d5600332-47ec-44b0-aee1-1bc43fe1602d</embedded-action>
+    <embedded-action>cecb6962-ac47-4366-80fd-080b283dbe00</embedded-action>
+    <embedded-action>fb7530e1-665b-45f0-99f1-9a450835b850</embedded-action>
+    <embedded-action>3b68cd32-aab9-45c2-824b-66140ddd5dfb</embedded-action>
+    <embedded-action>77b55cf8-d001-432c-9531-c21141fded53</embedded-action>
+    <embedded-action>47bf9940-61ac-453a-9da3-1a84e1326b58</embedded-action>
+    <embedded-action>4dd7ddcc-4016-4492-ab3b-e716ab38c3f1</embedded-action>
+    <embedded-action>5f0bd86c-e853-40a9-8b6e-7a75795aa7a2</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="font/woff"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/tyes-app/HankenGrotesk-Regular.8773d38b9c6d5da3.woff"
+    path="/tyes-app/HankenGrotesk-Regular.8773d38b9c6d5da3.woff"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="e202bc2f-740a-4ff6-bcfa-1d1d66a94128" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_e202bc2f-740a-4ff6-bcfa-1d1d66a94128.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=0"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="font"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:58 GMT&#xd;
+content-type: font/woff&#xd;
+content-length: 16772&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: "69038827-4184"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/polyfills.f8cd421c105de44d.js"
+    path="/tyes-app/polyfills.f8cd421c105de44d.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="135240"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="1fbc360c-86a4-4319-a023-a7de9971b77d" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_1fbc360c-86a4-4319-a023-a7de9971b77d</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_1fbc360c-86a4-4319-a023-a7de9971b77d.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="sec-purpose" value="prefetch;prerender"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:58 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-21048"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/main.4be183a189f36d7d.js"
+    path="/tyes-app/main.4be183a189f36d7d.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="20455"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="07a9b9b6-015e-41a4-b9be-afd2bd715c5f" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_07a9b9b6-015e-41a4-b9be-afd2bd715c5f</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_07a9b9b6-015e-41a4-b9be-afd2bd715c5f.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="sec-purpose" value="prefetch;prerender"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:58 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-4fe7"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="text/css"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/styles.c7d27455ced42571.css"
+    path="/tyes-app/styles.c7d27455ced42571.css" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="483109"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="f8c67b7a-7721-4ead-aaf5-b89024dc2fe4" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f8c67b7a-7721-4ead-aaf5-b89024dc2fe4.css</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f8c67b7a-7721-4ead-aaf5-b89024dc2fe4.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="priority" value="u=4"/>
+    <header name="accept" value="text/css,*/*;q=0.1"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="style"/>
+    <header name="sec-purpose" value="prefetch;prerender"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:58 GMT&#xd;
+content-type: text/css&#xd;
+content-length: 483109&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: "69038827-75f25"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/3488.7da7736cfcf41d0c.js"
+    path="/tyes-app/3488.7da7736cfcf41d0c.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="5768"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="cb7d4881-8988-4105-b5b9-1cfa8071290e" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_cb7d4881-8988-4105-b5b9-1cfa8071290e</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_cb7d4881-8988-4105-b5b9-1cfa8071290e.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1688"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/7546.70f4db691b9681e2.js"
+    path="/tyes-app/7546.70f4db691b9681e2.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="11521"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="16cd97a4-3dfe-46d3-8fc5-2b802440c2b7" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_16cd97a4-3dfe-46d3-8fc5-2b802440c2b7</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_16cd97a4-3dfe-46d3-8fc5-2b802440c2b7.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-2d01"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/7705.9a82b82f8ad73d87.js"
+    path="/tyes-app/7705.9a82b82f8ad73d87.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="282882"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="85c5a217-4467-4667-8ecb-b575dab40dd6" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_85c5a217-4467-4667-8ecb-b575dab40dd6</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_85c5a217-4467-4667-8ecb-b575dab40dd6.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-45102"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/177.b2f9df5dedddba58.js"
+    path="/tyes-app/177.b2f9df5dedddba58.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="74876"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="d9bdb473-86fc-4fdc-92cb-ae46744ce7ea" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_d9bdb473-86fc-4fdc-92cb-ae46744ce7ea</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d9bdb473-86fc-4fdc-92cb-ae46744ce7ea.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1247c"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/6939.6b5f3ec9a2d99cef.js"
+    path="/tyes-app/6939.6b5f3ec9a2d99cef.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="7216"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="55832324-9ca3-4c7a-abab-f6cb882f6638" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_55832324-9ca3-4c7a-abab-f6cb882f6638</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_55832324-9ca3-4c7a-abab-f6cb882f6638.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1c30"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/3.1ff62ce367e4b15a.js"
+    path="/tyes-app/3.1ff62ce367e4b15a.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="105930"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="5b35c4ec-abcf-4090-8bc6-8fbceef0e2dc" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_5b35c4ec-abcf-4090-8bc6-8fbceef0e2dc</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_5b35c4ec-abcf-4090-8bc6-8fbceef0e2dc.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-19dca"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/6969.d800e063f9bf65f6.js"
+    path="/tyes-app/6969.d800e063f9bf65f6.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="123536"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="c3d17021-3c99-4ac5-9804-f8d907a56afe" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_c3d17021-3c99-4ac5-9804-f8d907a56afe</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_c3d17021-3c99-4ac5-9804-f8d907a56afe.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1e290"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/5351.1bb9e687185ecbc0.js"
+    path="/tyes-app/5351.1bb9e687185ecbc0.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="113049"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="e9fb5489-fc9b-43ee-ad24-2b508146e9d1" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_e9fb5489-fc9b-43ee-ad24-2b508146e9d1</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_e9fb5489-fc9b-43ee-ad24-2b508146e9d1.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1b999"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/1626.b0cfd18d017ba0d8.js"
+    path="/tyes-app/1626.b0cfd18d017ba0d8.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="46656"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="6d1768fe-e83b-4962-9ea9-b4a37894e700" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_6d1768fe-e83b-4962-9ea9-b4a37894e700</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_6d1768fe-e83b-4962-9ea9-b4a37894e700.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-b640"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/9213.24dd5ebe63a10aa7.js"
+    path="/tyes-app/9213.24dd5ebe63a10aa7.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="49469"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="99272cc0-c30c-40b4-b10a-a2ee0e9e1866" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_99272cc0-c30c-40b4-b10a-a2ee0e9e1866</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_99272cc0-c30c-40b4-b10a-a2ee0e9e1866.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-c13d"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/3719.56fefcd820a3e89c.js"
+    path="/tyes-app/3719.56fefcd820a3e89c.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="134287"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="d5884165-cd61-4806-8e61-18a278e03748" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_d5884165-cd61-4806-8e61-18a278e03748</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d5884165-cd61-4806-8e61-18a278e03748.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-20c8f"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/9417.0babff33bc1e34ac.js"
+    path="/tyes-app/9417.0babff33bc1e34ac.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="80254"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="8c2e2aa5-1b99-49e4-99f6-fbe96a51629f" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_8c2e2aa5-1b99-49e4-99f6-fbe96a51629f</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_8c2e2aa5-1b99-49e4-99f6-fbe96a51629f.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1397e"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/6471.9d3ee95f4e94486f.js"
+    path="/tyes-app/6471.9d3ee95f4e94486f.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="145824"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="d041c8a7-2298-4496-9e40-14eca1333860" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_d041c8a7-2298-4496-9e40-14eca1333860</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d041c8a7-2298-4496-9e40-14eca1333860.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-239a0"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/6160.6a99d90a56b6f791.js"
+    path="/tyes-app/6160.6a99d90a56b6f791.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="843195"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="ea2bfd73-bfed-4477-9dc2-d0759811c712" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_ea2bfd73-bfed-4477-9dc2-d0759811c712</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_ea2bfd73-bfed-4477-9dc2-d0759811c712.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-cddbb"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/1564.05a818703f7123f1.js"
+    path="/tyes-app/1564.05a818703f7123f1.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="10118"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="983560c0-a2dd-43a2-9e1a-d6d2a11c515c" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_983560c0-a2dd-43a2-9e1a-d6d2a11c515c</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_983560c0-a2dd-43a2-9e1a-d6d2a11c515c.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-2786"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/6978.6186e0920e094dca.js"
+    path="/tyes-app/6978.6186e0920e094dca.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="22024"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="f7139e77-e77b-497e-91d4-e8a9b4129bad" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f7139e77-e77b-497e-91d4-e8a9b4129bad</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f7139e77-e77b-497e-91d4-e8a9b4129bad.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-5608"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/850.385e7d87e1546030.js"
+    path="/tyes-app/850.385e7d87e1546030.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="105253"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="c0d25c2b-9f22-42d3-b72c-f39beaa2ec37" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_c0d25c2b-9f22-42d3-b72c-f39beaa2ec37</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_c0d25c2b-9f22-42d3-b72c-f39beaa2ec37.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-19b25"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/1997.03f201db1c1ae7e1.js"
+    path="/tyes-app/1997.03f201db1c1ae7e1.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="2252"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="f0651275-c211-4976-9625-ae981a09c80d" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f0651275-c211-4976-9625-ae981a09c80d</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f0651275-c211-4976-9625-ae981a09c80d.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-8cc"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/3902.1baa5988aa13d91d.js"
+    path="/tyes-app/3902.1baa5988aa13d91d.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="150163"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="5aa53e52-d2df-47f8-a037-3d7c1739d1fd" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_5aa53e52-d2df-47f8-a037-3d7c1739d1fd</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_5aa53e52-d2df-47f8-a037-3d7c1739d1fd.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-24a93"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/3215.43e83c09672b7f27.js"
+    path="/tyes-app/3215.43e83c09672b7f27.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="10582"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="f45b590d-7389-400f-90e1-33e98e4a3413" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f45b590d-7389-400f-90e1-33e98e4a3413</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f45b590d-7389-400f-90e1-33e98e4a3413.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-2956"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/9042.64d7a851e29cd02e.js"
+    path="/tyes-app/9042.64d7a851e29cd02e.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="83711"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="1752c31c-c7e3-424e-b569-1c4d9ca17c7e" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_1752c31c-c7e3-424e-b569-1c4d9ca17c7e</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_1752c31c-c7e3-424e-b569-1c4d9ca17c7e.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-146ff"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/8834.701e4ff0412a75e7.js"
+    path="/tyes-app/8834.701e4ff0412a75e7.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="145716"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="541a9a8e-874e-4af2-add1-351d487a9351" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_541a9a8e-874e-4af2-add1-351d487a9351</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_541a9a8e-874e-4af2-add1-351d487a9351.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-23934"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/5084.cbdb21c41b4c9848.js"
+    path="/tyes-app/5084.cbdb21c41b4c9848.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="205223"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="bb4c0c97-8d68-47a7-900e-d147ef8b0c8c" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_bb4c0c97-8d68-47a7-900e-d147ef8b0c8c</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_bb4c0c97-8d68-47a7-900e-d147ef8b0c8c.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-321a7"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/4823.0718dd4567b6cf57.js"
+    path="/tyes-app/4823.0718dd4567b6cf57.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="100025"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="f860d8a4-d854-4f9f-b2d3-afc9c34c39c7" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f860d8a4-d854-4f9f-b2d3-afc9c34c39c7</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f860d8a4-d854-4f9f-b2d3-afc9c34c39c7.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-186b9"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/9115.efe7d74083bb676b.js"
+    path="/tyes-app/9115.efe7d74083bb676b.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="108114"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="6860f7ed-a922-4a38-8cf4-410275ba25a6" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_6860f7ed-a922-4a38-8cf4-410275ba25a6</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_6860f7ed-a922-4a38-8cf4-410275ba25a6.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1a652"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/9454.881b65ada3fb0cec.js"
+    path="/tyes-app/9454.881b65ada3fb0cec.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="95219"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="2476bc72-b335-4daf-baa6-969f7a89ccf2" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_2476bc72-b335-4daf-baa6-969f7a89ccf2</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2476bc72-b335-4daf-baa6-969f7a89ccf2.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-173f3"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/2798.d09d9597822e1cfd.js"
+    path="/tyes-app/2798.d09d9597822e1cfd.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="112432"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="679e9e4e-bd8b-4d13-8f6e-76be084357d6" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_679e9e4e-bd8b-4d13-8f6e-76be084357d6</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_679e9e4e-bd8b-4d13-8f6e-76be084357d6.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1b730"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/5416.1cf75177132aae73.js"
+    path="/tyes-app/5416.1cf75177132aae73.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="84837"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="ea0c50e3-b83c-4db7-b504-470be3a8f7eb" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_ea0c50e3-b83c-4db7-b504-470be3a8f7eb</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_ea0c50e3-b83c-4db7-b504-470be3a8f7eb.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-14b65"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/5951.ca0415472f18f261.js"
+    path="/tyes-app/5951.ca0415472f18f261.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="90478"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="75d4e8a3-c740-4d95-8e25-a8f1c083036a" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_75d4e8a3-c740-4d95-8e25-a8f1c083036a</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_75d4e8a3-c740-4d95-8e25-a8f1c083036a.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1616e"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/2765.2362ee482a5dc465.js"
+    path="/tyes-app/2765.2362ee482a5dc465.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="93065"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="acbb39f1-d5fe-44fa-8cda-81232efeb3a1" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_acbb39f1-d5fe-44fa-8cda-81232efeb3a1</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_acbb39f1-d5fe-44fa-8cda-81232efeb3a1.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-16b89"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/2791.7bf49baafb4a47fc.js"
+    path="/tyes-app/2791.7bf49baafb4a47fc.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="125792"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="f9f0067f-39a2-4848-80c2-93a96cca83e6" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f9f0067f-39a2-4848-80c2-93a96cca83e6</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f9f0067f-39a2-4848-80c2-93a96cca83e6.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1eb60"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/2023.4256d8e782c65915.js"
+    path="/tyes-app/2023.4256d8e782c65915.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="366620"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="f34bee3e-2b09-4916-b147-87bf9c77e1d9" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f34bee3e-2b09-4916-b147-87bf9c77e1d9</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f34bee3e-2b09-4916-b147-87bf9c77e1d9.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-5981c"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/4469.0f4c064de9672d84.js"
+    path="/tyes-app/4469.0f4c064de9672d84.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="153547"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="dce7217c-2bb1-442f-b4fb-219d8b4ed80e" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_dce7217c-2bb1-442f-b4fb-219d8b4ed80e</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_dce7217c-2bb1-442f-b4fb-219d8b4ed80e.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-257cb"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/8069.f9d8c9df6e6ffa8d.js"
+    path="/tyes-app/8069.f9d8c9df6e6ffa8d.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="90138"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="5d46e0aa-4a4b-4411-82bc-34bcf4d6a962" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_5d46e0aa-4a4b-4411-82bc-34bcf4d6a962</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_5d46e0aa-4a4b-4411-82bc-34bcf4d6a962.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1601a"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/1519.776a65edb8b9e849.js"
+    path="/tyes-app/1519.776a65edb8b9e849.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="1345209"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="d5600332-47ec-44b0-aee1-1bc43fe1602d" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_d5600332-47ec-44b0-aee1-1bc43fe1602d</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d5600332-47ec-44b0-aee1-1bc43fe1602d.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-1486b9"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/json"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/assets/config/base-config.json"
+    path="/tyes-app/assets/config/base-config.json" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="13248"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="cecb6962-ac47-4366-80fd-080b283dbe00" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_cecb6962-ac47-4366-80fd-080b283dbe00</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_cecb6962-ac47-4366-80fd-080b283dbe00.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="*/*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/json&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: W/"69038827-33c0"&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/json"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/assets/config/config.json"
+    path="/tyes-app/assets/config/config.json" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="6533"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="fb7530e1-665b-45f0-99f1-9a450835b850" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_fb7530e1-665b-45f0-99f1-9a450835b850</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_fb7530e1-665b-45f0-99f1-9a450835b850.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="*/*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/json&#xd;
+last-modified: Thu, 30 Oct 2025 15:50:31 GMT&#xd;
+etag: W/"69038947-1985"&#xd;
+cache-control: no-store, no-cache, must-revalidate, proxy-revalidate&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/json"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/assets/config/ocp-config.json"
+    path="/tyes-app/assets/config/ocp-config.json" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="851"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="3b68cd32-aab9-45c2-824b-66140ddd5dfb" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_3b68cd32-aab9-45c2-824b-66140ddd5dfb</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_3b68cd32-aab9-45c2-824b-66140ddd5dfb.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="_dd_s=rum=0&amp;expire=1761854199708&amp;logs=0; 9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="*/*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/json&#xd;
+content-length: 851&#xd;
+last-modified: Thu, 30 Oct 2025 15:50:31 GMT&#xd;
+etag: "69038947-353"&#xd;
+cache-control: no-store, no-cache, must-revalidate, proxy-revalidate&#xd;
+accept-ranges: bytes</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/5227.0150181411692a20.js"
+    path="/tyes-app/5227.0150181411692a20.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="715"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="77b55cf8-d001-432c-9531-c21141fded53" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_77b55cf8-d001-432c-9531-c21141fded53</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_77b55cf8-d001-432c-9531-c21141fded53.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60; _dd_s=rum=0&amp;expire=1761854399721&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: application/javascript&#xd;
+content-length: 715&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: "69038827-2cb"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="font/woff"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/Lato-Regular.2fe2df8844fda0a1.woff"
+    path="/tyes-app/Lato-Regular.2fe2df8844fda0a1.woff" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="47bf9940-61ac-453a-9da3-1a84e1326b58" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_47bf9940-61ac-453a-9da3-1a84e1326b58.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/styles.c7d27455ced42571.css"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60; _dd_s=rum=0&amp;expire=1761854399721&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=0"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="font"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: font/woff&#xd;
+content-length: 309192&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: "69038827-4b7c8"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/assets/image/tyes-logo-white.png"
+    path="/tyes-app/assets/image/tyes-logo-white.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="4dd7ddcc-4016-4492-ab3b-e716ab38c3f1" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_4dd7ddcc-4016-4492-ab3b-e716ab38c3f1.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60; _dd_s=rum=0&amp;expire=1761854399721&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: image/png&#xd;
+content-length: 21603&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: "69038827-5463"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/assets/image/log-white.png"
+    path="/tyes-app/assets/image/log-white.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0ee9d75c-c248-4d9e-bfbd-08ff1b57ea3d.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="5f0bd86c-e853-40a9-8b6e-7a75795aa7a2" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_5f0bd86c-e853-40a9-8b6e-7a75795aa7a2.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=b52241feae5a21d4ae6bfa6820aa9d60; _dd_s=rum=0&amp;expire=1761854399721&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Thu, 30 Oct 2025 19:44:59 GMT&#xd;
+content-type: image/png&#xd;
+content-length: 15937&#xd;
+last-modified: Thu, 30 Oct 2025 15:45:43 GMT&#xd;
+etag: "69038827-3e41"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
